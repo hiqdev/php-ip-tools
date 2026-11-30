@@ -3,7 +3,7 @@
     "description": "A library based on rlanvin/php-ip for IP addresses calculations",
     "type": "library",
     "require": {
-        "php": ">=7.4",
+        "php": "^8.4",
         "rlanvin/php-ip": "^3.0.0",
         "symfony/polyfill-php80": "^v1.25"
     },
